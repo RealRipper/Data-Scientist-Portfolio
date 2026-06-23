@@ -36,6 +36,43 @@ export default function About() {
               {profile.blurb}
             </p>
 
+            {/* Quick facts grid */}
+            <div className="mt-8 grid grid-cols-2 sm:grid-cols-3 gap-3">
+              <div className="rounded-lg border border-border bg-surface p-4">
+                <p className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground">
+                  Education
+                </p>
+                <p className="mt-1.5 font-display text-base leading-snug">
+                  NIT Bhopal &apos;25
+                </p>
+                <p className="text-xs text-muted-foreground mt-0.5">
+                  Math &amp; Data Science
+                </p>
+              </div>
+              <div className="rounded-lg border border-border bg-surface p-4">
+                <p className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground">
+                  Focus
+                </p>
+                <p className="mt-1.5 font-display text-base leading-snug">
+                  ML + Data
+                </p>
+                <p className="text-xs text-muted-foreground mt-0.5">
+                  Models &amp; pipelines
+                </p>
+              </div>
+              <div className="rounded-lg border border-border bg-surface p-4 col-span-2 sm:col-span-1">
+                <p className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground">
+                  Highlights
+                </p>
+                <p className="mt-1.5 font-display text-base leading-snug">
+                  Amazon ML &apos;24
+                </p>
+                <p className="text-xs text-muted-foreground mt-0.5">
+                  Summer School alum
+                </p>
+              </div>
+            </div>
+
             <div className="mt-10 space-y-6">
               {skills.map((g) => (
                 <div key={g.group} data-testid={`skills-group-${g.group.replace(/\s+/g, "-").toLowerCase()}`}>

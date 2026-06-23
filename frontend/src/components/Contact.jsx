@@ -36,7 +36,7 @@ export default function Contact() {
       <div className="max-w-6xl mx-auto px-6 md:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
           <div className="reveal">
-            <p className="label-eyebrow mb-4">06 — Get in touch</p>
+            <p className="label-eyebrow mb-4">07 — Get in touch</p>
             <h2 className="font-display text-3xl sm:text-4xl tracking-tight text-balance">
               Let&apos;s build <span className="italic text-primary">something good</span> together.
             </h2>

@@ -15,8 +15,8 @@ export const profile = {
   role: "Data Scientist",
   tagline: "I build ML systems and the reliable data pipelines that power them.",
   location: "Mumbai, India — open to remote / relocation",
-  bio: "Data Scientist focused on building ML systems and the data pipelines that power them. I'm comfortable taking a model from notebook to production — across Python, scikit-learn, TensorFlow, Snowflake, Airflow, and dbt. NIT Bhopal '25, Amazon ML Summer School alum, and completed the ML Specialization (DeepLearning.AI / Stanford).",
-  blurb: "Lately I'm into: warehouse-native ML, recommender systems, LLM-driven analytics with Snowflake Cortex, and shipping models that hold up in production.",
+  bio: "Data Scientist focused on building ML systems and the data pipelines that power them. I graduated from NIT Bhopal in 2025 with a B.Tech in Mathematics & Data Science, and I'm equally comfortable with the math behind a model and the engineering needed to put it in production — across Python, scikit-learn, TensorFlow, Snowflake, Airflow, and dbt. Amazon ML Summer School '24 alum and completed the ML Specialization (DeepLearning.AI / Stanford, Andrew Ng).",
+  blurb: "Lately I'm into: recommender systems, warehouse-native ML, LLM-driven analytics with Snowflake Cortex, and shipping models that hold up under real production traffic.",
   email: "ankitsingh.career@gmail.com",
   resumeUrl: "/resume.pdf",
   socials: {
@@ -179,6 +179,7 @@ export const navLinks = [
   { id: "projects", label: "Projects" },
   { id: "papers", label: "Papers" },
   { id: "blog", label: "Blog" },
-  { id: "certifications", label: "Certifications" },
+  { id: "certifications", label: "Certs" },
+  { id: "resume", label: "Resume" },
   { id: "contact", label: "Contact" },
 ];

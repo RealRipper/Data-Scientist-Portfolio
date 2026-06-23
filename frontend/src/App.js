@@ -10,6 +10,7 @@ import Projects from "./components/Projects";
 import Papers from "./components/Papers";
 import Blog from "./components/Blog";
 import Certifications from "./components/Certifications";
+import Resume from "./components/Resume";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -26,6 +27,7 @@ const Home = () => {
         <Papers />
         <Blog />
         <Certifications />
+        <Resume />
         <Contact />
       </main>
       <Footer />
