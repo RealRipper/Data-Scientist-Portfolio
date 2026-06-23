@@ -15,7 +15,7 @@ export const profile = {
   role: "Data Scientist",
   tagline: "I build ML systems and the reliable data pipelines that power them.",
   location: "Mumbai, India — open to remote / relocation",
-  bio: "Data Scientist with deep data-engineering chops. I build ML models and the production pipelines that feed them — currently shipping data products at Cimpress (BuildASign) using DBT, Airflow, Snowflake, and Looker, where I cut DBT model runtimes from 45 minutes to 4. NIT Bhopal '25 (Mathematics & Data Science), Amazon ML Summer School alum, and completed the ML Specialization (DeepLearning.AI / Stanford).",
+  bio: "Data Scientist focused on building ML systems and the data pipelines that power them. I'm comfortable taking a model from notebook to production — across Python, scikit-learn, TensorFlow, Snowflake, Airflow, and dbt. NIT Bhopal '25, Amazon ML Summer School alum, and completed the ML Specialization (DeepLearning.AI / Stanford).",
   blurb: "Lately I'm into: warehouse-native ML, recommender systems, LLM-driven analytics with Snowflake Cortex, and shipping models that hold up in production.",
   email: "ankitsingh.career@gmail.com",
   resumeUrl: "/resume.pdf",
@@ -32,29 +32,36 @@ export const profile = {
 
 export const skills = [
   {
+    group: "Languages",
+    items: ["Python", "SQL", "C++", "JavaScript"],
+  },
+  {
     group: "ML / AI",
     items: [
-      "Supervised ML",
-      "Unsupervised ML",
+      "Scikit-learn",
+      "TensorFlow",
+      "NumPy",
+      "Pandas",
       "Deep Learning",
       "NLP",
-      "Computer Vision",
       "Recommender Systems",
+      "TF-IDF",
+      "Cosine Similarity",
       "LLMs",
       "Snowflake Cortex",
     ],
   },
   {
-    group: "Languages",
-    items: ["Python", "SQL"],
-  },
-  {
     group: "Data Engineering",
-    items: ["Airflow", "Snowflake", "dbt", "Airbyte", "Looker", "ETL / ELT"],
+    items: ["Snowflake", "Airflow", "dbt", "AWS Redshift", "Spark", "Hadoop", "GitLab CI/CD"],
   },
   {
-    group: "Tools",
-    items: ["Git", "GitHub", "Cloud Data Warehousing", "Linux", "Docker"],
+    group: "Frameworks & Apps",
+    items: ["Flask", "Streamlit", "React", "Looker", "LookML"],
+  },
+  {
+    group: "Cloud & Tools",
+    items: ["AWS (S3, SageMaker, EC2)", "Docker", "Git", "Vercel", "Postman"],
   },
 ];
 
@@ -101,7 +108,7 @@ export const projects = [
   {
     title: "Realtime ELT Platform",
     description:
-      "Production-grade ELT stack moving 50M+ rows/day from Postgres + SaaS sources into Snowflake via Airbyte, with dbt models powering Looker dashboards. Airflow orchestrates dependencies and SLA alerts. Optimized DBT models cut runtime from 45 mins → 4 mins.",
+      "Production-grade ELT stack moving 50M+ rows/day from Postgres + SaaS sources into Snowflake via Airbyte, with dbt models powering Looker dashboards. Airflow orchestrates dependencies and SLA alerts.",
     tags: ["Airflow", "Snowflake", "dbt", "Airbyte", "Looker"],
     repo: "https://github.com/RealRipper",
     demo: "",

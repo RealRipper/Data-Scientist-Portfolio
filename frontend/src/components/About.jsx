@@ -1,5 +1,6 @@
 import { profile, skills } from "../data/site";
 import { useTheme } from "../lib/theme";
+import { GitHubCalendar } from "react-github-calendar";
 
 export default function About() {
   const { theme } = useTheme();
@@ -8,8 +9,13 @@ export default function About() {
   const ghParams = `username=${profile.socials.githubUser}&show_icons=true&hide_border=true&bg_color=00000000&title_color=059669&icon_color=059669&text_color=${theme === "dark" ? "9BAE9D" : "475569"}`;
   const ghStatsUrl = `https://github-readme-stats.vercel.app/api?${ghParams}`;
   const ghLangsUrl = `https://github-readme-stats.vercel.app/api/top-langs/?username=${profile.socials.githubUser}&layout=compact&hide_border=true&bg_color=00000000&title_color=059669&text_color=${theme === "dark" ? "9BAE9D" : "475569"}`;
-  const ghStreakUrl = `https://github-readme-streak-stats.herokuapp.com/?user=${profile.socials.githubUser}&hide_border=true&background=00000000&ring=059669&fire=059669&currStreakLabel=059669&sideLabels=${theme === "dark" ? "9BAE9D" : "475569"}&dates=${theme === "dark" ? "9BAE9D" : "475569"}&stroke=${theme === "dark" ? "9BAE9D" : "475569"}&currStreakNum=${theme === "dark" ? "F4F7F5" : "0F172A"}&sideNums=${theme === "dark" ? "F4F7F5" : "0F172A"}`;
   const lcUrl = `https://leetcard.jacoblin.cool/${profile.socials.leetcodeUser}?theme=${theme === "dark" ? "dark" : "light"}&font=JetBrains%20Mono&ext=heatmap`;
+
+  // Emerald palette for the contribution heatmap (5 shades light → dark)
+  const calendarTheme = {
+    dark: ["#161b1a", "#0f3a2a", "#0d6840", "#0a9355", "#10b981"],
+    light: ["#ebedf0", "#c6f1da", "#6ee7b7", "#10b981", "#047857"],
+  };
 
   return (
     <section id="about" className="py-24 md:py-32 border-t border-border" data-testid="about-section">
@@ -60,17 +66,30 @@ export default function About() {
                 loading="lazy"
                 data-testid="github-stats-img"
               />
-              <img
-                src={ghStreakUrl}
-                alt="GitHub streak"
-                className="w-full mt-2"
-                loading="lazy"
-                data-testid="github-streak-img"
-              />
+              <div className="mt-4 pt-4 border-t border-border">
+                <p className="text-[11px] font-mono uppercase tracking-[0.18em] text-muted-foreground mb-3">
+                  Contribution activity
+                </p>
+                <div className="overflow-x-auto" data-testid="github-calendar">
+                  <GitHubCalendar
+                    username={profile.socials.githubUser}
+                    theme={calendarTheme}
+                    colorScheme={theme === "dark" ? "dark" : "light"}
+                    hideColorLegend
+                    hideMonthLabels={false}
+                    blockSize={11}
+                    blockMargin={3}
+                    fontSize={11}
+                    labels={{
+                      totalCount: "{{count}} contributions in the last year",
+                    }}
+                  />
+                </div>
+              </div>
               <img
                 src={ghLangsUrl}
                 alt="GitHub top languages"
-                className="w-full mt-2"
+                className="w-full mt-4"
                 loading="lazy"
                 data-testid="github-langs-img"
               />
