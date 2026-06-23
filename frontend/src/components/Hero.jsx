@@ -54,8 +54,8 @@ export default function Hero() {
             className="mt-8 max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed"
             data-testid="hero-tagline"
           >
-            {profile.tagline} I work across Airflow, Snowflake, dbt, and the modern
-            ML stack to ship analytics and data products engineers actually trust.
+            {profile.tagline} I work across Python, Snowflake, dbt, and the modern
+            ML stack to ship models and analytics that hold up in production.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-3">

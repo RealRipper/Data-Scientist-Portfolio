@@ -12,11 +12,11 @@
 
 export const profile = {
   name: "Ankit Singh",
-  role: "Data Engineer",
-  tagline: "I build reliable data pipelines and ML-driven systems.",
-  location: "India — open to remote / relocation",
-  bio: "Data Engineer specializing in scalable ETL/ELT pipelines and modern data platforms. I work across Airflow, Snowflake, dbt, Looker, and Airbyte, and I'm increasingly focused on applying machine learning to real-world data problems. NIT Bhopal '25 — Amazon ML Summer School alum.",
-  blurb: "Lately I'm into: warehouse-native ML, LLM-driven analytics with Snowflake Cortex, and shipping data products that engineers and analysts actually trust.",
+  role: "Data Scientist",
+  tagline: "I build ML systems and the reliable data pipelines that power them.",
+  location: "Mumbai, India — open to remote / relocation",
+  bio: "Data Scientist with deep data-engineering chops. I build ML models and the production pipelines that feed them — currently shipping data products at Cimpress (BuildASign) using DBT, Airflow, Snowflake, and Looker, where I cut DBT model runtimes from 45 minutes to 4. NIT Bhopal '25 (Mathematics & Data Science), Amazon ML Summer School alum, and completed the ML Specialization (DeepLearning.AI / Stanford).",
+  blurb: "Lately I'm into: warehouse-native ML, recommender systems, LLM-driven analytics with Snowflake Cortex, and shipping models that hold up in production.",
   email: "ankitsingh.career@gmail.com",
   resumeUrl: "/resume.pdf",
   socials: {
@@ -32,22 +32,25 @@ export const profile = {
 
 export const skills = [
   {
-    group: "Data Engineering",
-    items: ["Airflow", "Snowflake", "dbt", "Airbyte", "Looker", "ETL / ELT"],
+    group: "ML / AI",
+    items: [
+      "Supervised ML",
+      "Unsupervised ML",
+      "Deep Learning",
+      "NLP",
+      "Computer Vision",
+      "Recommender Systems",
+      "LLMs",
+      "Snowflake Cortex",
+    ],
   },
   {
     group: "Languages",
     items: ["Python", "SQL"],
   },
   {
-    group: "ML / AI",
-    items: [
-      "Supervised ML",
-      "Unsupervised ML",
-      "Recommender Systems",
-      "LLMs",
-      "Snowflake Cortex",
-    ],
+    group: "Data Engineering",
+    items: ["Airflow", "Snowflake", "dbt", "Airbyte", "Looker", "ETL / ELT"],
   },
   {
     group: "Tools",
@@ -60,22 +63,22 @@ export const skills = [
 // =====================================================================
 export const projects = [
   {
-    title: "Realtime ELT Platform",
+    title: "Amazon Clone with ML Recommendations",
     description:
-      "Production-grade ELT stack moving 50M+ rows/day from Postgres + SaaS sources into Snowflake via Airbyte, with dbt models powering Looker dashboards. Airflow orchestrates dependencies and SLA alerts.",
-    tags: ["Airflow", "Snowflake", "dbt", "Airbyte", "Looker"],
+      "Full-stack Amazon-style storefront powered by a hybrid recommender (collaborative + content-based) trained on user interactions. Personalized 'for you' rails, similar-item suggestions, and a clean catalog/checkout flow.",
+    tags: ["Python", "ML", "Recsys", "React", "FastAPI"],
     repo: "https://github.com/RealRipper",
-    demo: "",
+    demo: "https://amazon-clone-with-ml.vercel.app/",
     year: "2025",
   },
   {
-    title: "Recommender System for E-commerce",
+    title: "Netflix Clone",
     description:
-      "Hybrid collaborative + content-based recommender trained on 1M+ user interactions. Served via FastAPI with sub-50ms p95, including offline evaluation harness (NDCG@10, recall@K).",
-    tags: ["Python", "PyTorch", "FastAPI", "Recsys"],
+      "Streaming-style UI with dynamic browse rails, search, and rich movie metadata via TMDB. Built as a sandbox for testing recommendation strategies and content-based ranking.",
+    tags: ["React", "TMDB", "Tailwind", "Recsys"],
     repo: "https://github.com/RealRipper",
-    demo: "",
-    year: "2024",
+    demo: "https://netflix-clone-gamma-sand-41.vercel.app/",
+    year: "2025",
   },
   {
     title: "Cortex-powered Analytics Assistant",
@@ -94,6 +97,15 @@ export const projects = [
     repo: "https://github.com/RealRipper",
     demo: "",
     year: "2024",
+  },
+  {
+    title: "Realtime ELT Platform",
+    description:
+      "Production-grade ELT stack moving 50M+ rows/day from Postgres + SaaS sources into Snowflake via Airbyte, with dbt models powering Looker dashboards. Airflow orchestrates dependencies and SLA alerts. Optimized DBT models cut runtime from 45 mins → 4 mins.",
+    tags: ["Airflow", "Snowflake", "dbt", "Airbyte", "Looker"],
+    repo: "https://github.com/RealRipper",
+    demo: "",
+    year: "2025",
   },
 ];
 

@@ -8,6 +8,7 @@ export default function About() {
   const ghParams = `username=${profile.socials.githubUser}&show_icons=true&hide_border=true&bg_color=00000000&title_color=059669&icon_color=059669&text_color=${theme === "dark" ? "9BAE9D" : "475569"}`;
   const ghStatsUrl = `https://github-readme-stats.vercel.app/api?${ghParams}`;
   const ghLangsUrl = `https://github-readme-stats.vercel.app/api/top-langs/?username=${profile.socials.githubUser}&layout=compact&hide_border=true&bg_color=00000000&title_color=059669&text_color=${theme === "dark" ? "9BAE9D" : "475569"}`;
+  const ghStreakUrl = `https://github-readme-streak-stats.herokuapp.com/?user=${profile.socials.githubUser}&hide_border=true&background=00000000&ring=059669&fire=059669&currStreakLabel=059669&sideLabels=${theme === "dark" ? "9BAE9D" : "475569"}&dates=${theme === "dark" ? "9BAE9D" : "475569"}&stroke=${theme === "dark" ? "9BAE9D" : "475569"}&currStreakNum=${theme === "dark" ? "F4F7F5" : "0F172A"}&sideNums=${theme === "dark" ? "F4F7F5" : "0F172A"}`;
   const lcUrl = `https://leetcard.jacoblin.cool/${profile.socials.leetcodeUser}?theme=${theme === "dark" ? "dark" : "light"}&font=JetBrains%20Mono&ext=heatmap`;
 
   return (
@@ -58,6 +59,13 @@ export default function About() {
                 className="w-full"
                 loading="lazy"
                 data-testid="github-stats-img"
+              />
+              <img
+                src={ghStreakUrl}
+                alt="GitHub streak"
+                className="w-full mt-2"
+                loading="lazy"
+                data-testid="github-streak-img"
               />
               <img
                 src={ghLangsUrl}
