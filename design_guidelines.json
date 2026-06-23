@@ -1,0 +1,129 @@
+{
+  "theme": "dark",
+  "archetype": "5",
+  "archetype_name": "Luxury / Professional",
+  "design_rationale": "A refined, senior-level data engineer portfolio. It avoids generic 'fintech bro' aesthetics by utilizing a deep emerald accent color (muted teal-green) and a structured, typography-first layout. The dark theme with generous whitespace conveys authority and intention. We pair a distinctive serif (Fraunces) for headings with a clean geometric sans (Manrope) for body and JetBrains Mono for technical elements to establish a 'high-end tech' feel.",
+  "typography": {
+    "heading_font": "Fraunces",
+    "body_font": "Manrope",
+    "mono_font": "JetBrains Mono",
+    "font_pairings": [
+      "Fraunces (Headings) + Manrope (Body) + JetBrains Mono (Technical accents)"
+    ],
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+      "h2": "text-3xl sm:text-4xl tracking-tight",
+      "h3": "text-xl sm:text-2xl",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "mono_small": "text-sm font-mono tracking-tight",
+      "labels": "text-xs font-mono uppercase tracking-[0.2em]"
+    }
+  },
+  "colors": {
+    "dark": {
+      "background": "#090C0A",
+      "surface": "#121814",
+      "surface_hover": "#1A241E",
+      "border": "#1F2E29",
+      "primary": "#059669",
+      "primary_hover": "#047857",
+      "primary_foreground": "#ECFDF5",
+      "text_primary": "#F4F7F5",
+      "text_secondary": "#9BAE9D",
+      "accent_muted": "#064E3B",
+      "glass": "bg-[#090C0A]/70 backdrop-blur-xl"
+    },
+    "light": {
+      "background": "#F4F7F5",
+      "surface": "#FFFFFF",
+      "surface_hover": "#F0Fdf4",
+      "border": "#E5E7EB",
+      "primary": "#047857",
+      "primary_hover": "#065F46",
+      "primary_foreground": "#FFFFFF",
+      "text_primary": "#0F172A",
+      "text_secondary": "#475569",
+      "accent_muted": "#D1FAE5",
+      "glass": "bg-[#F4F7F5]/70 backdrop-blur-xl"
+    }
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-6xl mx-auto px-6 md:px-12",
+    "grid_strategy": {
+      "projects": "grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12",
+      "about_bento": "grid grid-cols-1 md:grid-cols-3 gap-6"
+    },
+    "spacing_scale": "Use generous spacing. Example: gap-12 between major blocks, mb-8 for section descriptions.",
+    "alignment": "Left-align dense text. Center-align hero content for visual impact if desired, but left-aligned is strongly preferred for a technical, editorial feel."
+  },
+  "components": {
+    "hero": {
+      "layout": "Left-aligned, typography-heavy, generous negative space.",
+      "ctas": "Primary button in deep emerald (#059669). Secondary button as outline with hover effect.",
+      "social_icons": "react-icons or lucide-react with hover:scale-110 and text-primary transitions."
+    },
+    "about": {
+      "chips": "Interactive skill chips using Mono font. Subtle border (1px solid border-color) and muted background. Hover: border-primary, slight -translate-y-1."
+    },
+    "projects": {
+      "cards": "Minimalist rectangular cards (max 8px border-radius). Use a subtle 1px border. Hover state applies 'tracing beam' or subtle box-shadow with border color darkening.",
+      "tags": "Small mono tags for tech stack (e.g. Airflow, Snowflake, dbt)."
+    },
+    "contact_form": {
+      "style": "Use shadcn/ui Input and Textarea. Custom focus rings (focus:ring-primary). Minimal borders.",
+      "backend": "POST /api/contact storing to MongoDB with honeypot field."
+    },
+    "navigation": {
+      "style": "Sticky top, Crystal Glassmorphism. Navigation links visible on desktop (no hamburger unless mobile)."
+    }
+  },
+  "motion_and_interactions": {
+    "scroll_progress": "A 2px fixed top progress bar using primary color.",
+    "animations": "Subtle, fast. Use framer-motion. Entry: opacity 0 to 1, y: 10 to 0. Duration: 0.4s ease-out.",
+    "hover_states": "Cards lift (-translate-y-1) and buttons transition bg color. Explicitly set hover text colors to maintain contrast.",
+    "theme_toggle": "Smooth fade transition between light and dark modes."
+  },
+  "media": {
+    "images": [
+      {
+        "category": "portrait",
+        "description": "Professional placeholder for Ankit Singh (About Section)",
+        "url": "https://images.pexels.com/photos/28446973/pexels-photo-28446973.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "background",
+        "description": "Abstract data/network background (Optional Hero texture)",
+        "url": "https://images.pexels.com/photos/26765065/pexels-photo-26765065.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "installation": "npm install lucide-react"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure text over deep emerald background meets 4.5:1 ratio. Muted text should remain legible (slate-400 on dark, slate-600 on light).",
+    "testing": "All interactive elements MUST have data-testid attributes (e.g., data-testid='hero-cta-button', data-testid='contact-submit-btn').",
+    "motion": "Respect prefers-reduced-motion CSS query."
+  },
+  "instructions_to_main_agent": [
+    "Initialize React app with Tailwind CSS and Shadcn UI.",
+    "Add fonts Fraunces, Manrope, and JetBrains Mono via Google Fonts in index.html.",
+    "Set up dark mode as default using Tailwind's 'class' strategy. Create a toggle button.",
+    "Configure Tailwind config with the custom colors provided in the guidelines.",
+    "Build the Sticky Navbar with glassmorphism and a scroll progress bar.",
+    "Implement the Hero section with strong typography (Fraunces) and provided CTAs.",
+    "Implement the About section with the provided portrait image URL, bio, and interactive skill chips.",
+    "Integrate live GitHub and LeetCode stats widgets in the About section (can use GitHub Readme Stats API or similar public APIs).",
+    "Build the Projects grid with hover effects and tech stack tags.",
+    "Create the Research Papers section with collapsible abstracts (using Shadcn Accordion).",
+    "Add placeholder buttons for Blog (Medium/Substack).",
+    "Add a Certifications mini-section.",
+    "Add a functional Contact Form component with honeypot and POST request to FastAPI backend.",
+    "Set up FastAPI backend with MongoDB connection, creating an endpoint for /api/contact.",
+    "Include a Resume download button that points to the provided resume PDF.",
+    "Apply data-testid to all interactive components."
+  ]
+}
