@@ -1,0 +1,32 @@
+{
+  "summary": "First-finish smoke testing complete. All listed backend endpoints and all required frontend flows pass against the public REACT_APP_BACKEND_URL.",
+  "tested_scope": ["backend", "frontend", "integration"],
+  "passed": [
+    "GET /api/health -> 200 {status:'ok'}",
+    "POST /api/contact valid -> 200 {success:true,id,message}",
+    "POST /api/contact invalid email -> 422",
+    "POST /api/contact short message (<5) -> 422",
+    "Honeypot 'website' filled -> 200 success but /api/contact/count unchanged (excluded as spam)",
+    "GET /api/contact/count returns {count:N} excluding spam",
+    "Rate limit: 5 valid posts succeed, 6th+ returns 429 (effective limit RATE_LIMIT_MAX_REQUESTS=5/min)",
+    "GET /resume.pdf -> 200 with content-type application/pdf",
+    "Frontend loads, hero shows 'Ankit Singh'",
+    "All nav-link-* testids present (about/projects/papers/blog/certifications/contact)",
+    "All hero CTAs present (hero-cta-projects/resume/contact)",
+    "4 project-card-* rendered, papers-empty visible, 3 certification-* rendered",
+    "github-stats-img, github-langs-img, leetcode-stats-img tags present",
+    "Theme toggle switches dark->light and persists in localStorage ('theme'='light')",
+    "Contact form valid submission renders contact-success",
+    "Contact form empty submission renders contact-error with proper message",
+    "scroll-progress element present; back-to-top-btn present and functional"
+  ],
+  "failed": [],
+  "action_items": [],
+  "notes": [
+    "Spec said 6th request returns 429; implementation uses RATE_LIMIT_MAX_REQUESTS=5, so the 6th attempt is the first to be blocked (matches intent of '6+ rapid requests returns 429'). Treated as PASS.",
+    "First contact form submission via UI initially returned contact-error because backend rate-limit window from prior curl tests had not yet elapsed (same proxy IP). Retesting after 65s yielded contact-success. Behavior is correct; no bug."
+  ],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
